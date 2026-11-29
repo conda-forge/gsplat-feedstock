@@ -3,7 +3,7 @@ schema_version: 1
 context:
   name: gsplat
   version: "1.5.3"
-  build_number: 12
+  build_number: 13
 
 package:
   name: ${{ name|lower }}
